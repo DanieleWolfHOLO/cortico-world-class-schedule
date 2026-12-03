@@ -1,0 +1,21 @@
+{
+  "tableName": "2026秋",
+  "startDate": "2026-09-07",
+  "maxWeek": 16,
+  "timeList": [
+    { "node": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "node": 2, "startTime": "08:55", "endTime": "09:40" },
+    { "node": 3, "startTime": "10:00", "endTime": "10:45" },
+    { "node": 4, "startTime": "10:55", "endTime": "11:40" },
+    { "node": 5, "startTime": "14:00", "endTime": "14:45" },
+    { "node": 6, "startTime": "14:55", "endTime": "15:40" },
+    { "node": 7, "startTime": "16:00", "endTime": "16:45" },
+    { "node": 8, "startTime": "16:55", "endTime": "17:40" }
+  ],
+  "courseList": [
+    { "courseName": "高等数学", "day": 1, "startNode": 1, "step": 2, "room": "B203", "teacher": "王老师", "startWeek": 1, "endWeek": 16, "type": 0 },
+    { "courseName": "大学英语", "day": 3, "startNode": 3, "step": 2, "room": "外语楼 301", "teacher": "李老师", "startWeek": 1, "endWeek": 16, "type": 0 },
+    { "courseName": "数据结构", "day": 3, "startNode": 5, "step": 2, "room": "机房 A", "teacher": "陈老师", "startWeek": 1, "endWeek": 16, "type": 0 },
+    { "courseName": "体育（单周）", "day": 5, "startNode": 7, "step": 1, "room": "操场", "teacher": "赵老师", "startWeek": 1, "endWeek": 15, "type": 1 }
+  ]
+}

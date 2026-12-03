@@ -1,0 +1,70 @@
+{
+  "name": "cortico-world-class-schedule",
+  "version": "0.12.0",
+  "private": false,
+  "type": "module",
+  "description": "适人大学课程表Pro —— 给 Coopanion 用的课表世界：从教务一键导入、按周看、能贴标签，零依赖。",
+  "keywords": [
+    "cortico-world",
+    "coopanion",
+    "schedule",
+    "timetable",
+    "课表",
+    "教务"
+  ],
+  "license": "MIT",
+  "main": "./src/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "INSTALL.md",
+    "TUTORIAL.md",
+    "LICENSE",
+    "src",
+    "dist",
+    "tools",
+    "assets",
+    "samples",
+    "scripts",
+    "README.md",
+    "FORMAT.md",
+    "NOTICE",
+    "package.json"
+  ],
+  "scripts": {
+    "test": "node --test test/schedule.test.mjs",
+    "build": "node scripts/build-webui.mjs",
+    "import": "node tools/import.mjs"
+  },
+  "cortico": {
+    "kind": "world",
+    "api": 6,
+    "displayName": "适人大学课程表Pro",
+    "icon": "assets/icon.png",
+    "webUiClient": "dist/webui.js",
+    "locales": {
+      "zh": {
+        "displayName": "适人大学课程表Pro"
+      },
+      "en": {
+        "displayName": "Shiren University Timetable Pro"
+      }
+    }
+  },
+  "author": {
+    "name": "Daniele贤狼赫萝",
+    "url": "https://github.com/DanieleWolfHOLO"
+  },
+  "homepage": "https://github.com/DanieleWolfHOLO/cortico-world-class-schedule#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DanieleWolfHOLO/cortico-world-class-schedule.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DanieleWolfHOLO/cortico-world-class-schedule/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

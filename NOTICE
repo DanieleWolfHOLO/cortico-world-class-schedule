@@ -1,0 +1,11 @@
+cortico-world-class-schedule
+Copyright (c) 2026 Daniele
+
+This package is an independent, unofficial extension. It is NOT affiliated with,
+endorsed by, or sponsored by WakeUp 课程表 / 作业帮 / 数闪帮.
+
+It contains no code, assets, or binaries from that application. It reads a local
+schedule.json whose field names follow a widely used timetable JSON convention
+(courseList / timeList / startDate), for interoperability only.
+
+No network calls are made to any third-party service.

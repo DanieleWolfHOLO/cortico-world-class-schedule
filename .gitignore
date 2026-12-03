@@ -1,0 +1,22 @@
+# 依赖与产物
+node_modules/
+package-lock.json
+preview/
+*.tgz
+
+# 反编译产物与样本，一律不进仓库
+wu-re/
+*.apk
+wu_strings.txt
+dexs.py
+
+# 真实课表与个人配置
+schedule.json
+*.wakeup_schedule
+kb.csv
+customize.json
+ui-prefs.json
+
+# 备份
+*.bak
+*.bak-*
